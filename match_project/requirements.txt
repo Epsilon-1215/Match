@@ -1,0 +1,7 @@
+django
+djangorestframework
+spacy
+scikit-learn
+requests
+python-decouple
+djangorestframework-simplejwt

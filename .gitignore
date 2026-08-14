@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+db.sqlite3
+*.log
+node_modules/
+dist/
+build/
+.vscode/
+.idea/
+match_project/resumes/

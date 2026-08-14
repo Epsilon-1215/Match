@@ -1,0 +1,230 @@
+.upload-section {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.drop-zone {
+    border: 2px dashed var(--border);
+    border-radius: 12px;
+    padding: 4rem 2rem;
+    background-color: var(--bg-card);
+    transition: all 0.3s ease;
+    cursor: pointer;
+    margin-bottom: 2rem;
+}
+
+.drop-zone:hover {
+    border-color: var(--primary);
+    background-color: rgba(79, 70, 229, 0.05);
+}
+
+.drop-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.upload-btn {
+    padding: 1rem 3rem;
+    font-size: 1.1rem;
+}
+
+.upload-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.results-section {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.score-banner {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+}
+
+.score-banner .score-gauge {
+    width: 120px;
+    height: 120px;
+    margin-bottom: 0;
+    flex-shrink: 0;
+}
+
+.score-banner-text h2 {
+    margin: 0 0 0.25rem 0;
+}
+
+.score-summary {
+    color: var(--text-muted);
+    font-size: 1.1rem;
+    margin: 0;
+}
+
+.checklist-heading {
+    margin-bottom: 1rem;
+}
+
+.checklist-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+}
+
+@media (max-width: 768px) {
+    .score-banner {
+        flex-direction: column;
+        text-align: center;
+    }
+    .checklist-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.circular-chart {
+    display: block;
+    margin: 0 auto;
+    max-width: 80%;
+    max-height: 250px;
+}
+
+.circle-bg {
+    fill: none;
+    stroke: var(--border);
+    stroke-width: 3.8;
+}
+
+.circle {
+    fill: none;
+    stroke-width: 2.8;
+    stroke-linecap: round;
+    animation: progress 1s ease-out forwards;
+}
+
+.circular-chart text {
+    fill: var(--text-main);
+    font-family: inherit;
+    font-size: 0.5rem;
+    font-weight: 700;
+    text-anchor: middle;
+}
+
+@keyframes progress {
+    0% {
+        stroke-dasharray: 0 100;
+    }
+}
+
+.circle {
+    stroke: var(--success);
+}
+
+.check-item {
+    display: flex;
+    align-items: flex-start;
+    padding: 1.5rem;
+    border-radius: 8px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-left-width: 4px;
+}
+
+.check-item.passed {
+    border-left-color: var(--success);
+}
+
+.check-item.failed {
+    border-left-color: var(--warning);
+}
+
+.check-icon {
+    font-size: 1.5rem;
+    margin-right: 1.5rem;
+}
+
+.check-item.passed .check-icon {
+    color: var(--success);
+}
+
+.check-item.failed .check-icon {
+    color: var(--warning);
+}
+
+.check-content h4 {
+    margin: 0 0 0.25rem 0;
+    font-size: 1.1rem;
+}
+
+.check-content p.why-it-matters {
+    margin: 0.5rem 0 0 0;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    font-style: italic;
+    border-top: 1px dotted var(--border);
+    padding-top: 0.5rem;
+}
+
+.check-details {
+    color: var(--text-main);
+    font-size: 0.95rem;
+    margin-top: 0.25rem;
+}
+
+/* Chips and Progress Bar */
+.chips-container {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: 0.5rem;
+}
+
+.multi-line-chips {
+    gap: 0.75rem;
+}
+
+.chip {
+    display: inline-block;
+    padding: 0.2rem 0.5rem;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.chip-success {
+    background-color: rgba(16, 185, 129, 0.15);
+    color: var(--success);
+    border: 1px solid rgba(16, 185, 129, 0.3);
+}
+
+.chip-warning {
+    background-color: rgba(245, 158, 11, 0.15);
+    color: var(--warning);
+    border: 1px solid rgba(245, 158, 11, 0.3);
+}
+
+.progress-bar-bg {
+    width: 100%;
+    max-width: 250px;
+    height: 8px;
+    background-color: var(--border);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.progress-bar-fill {
+    height: 100%;
+    background-color: var(--primary);
+    transition: width 0.3s ease;
+}
+
+.btn-secondary {
+    margin-bottom: 1.5rem;
+}
